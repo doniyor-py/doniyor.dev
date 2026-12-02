@@ -830,7 +830,7 @@ main {
 .dot-list {
   list-style: none;
   padding: 0;
-  margin: 0 0 1.5rem;
+  margin: 0;
   display: grid;
   gap: 0.6rem;
   font-size: 0.875rem;
