@@ -563,15 +563,6 @@ main {
   color: var(--accent-ink);
 }
 
-.btn-outline-accent {
-  color: var(--accent-text);
-  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
-}
-
-.btn-outline-accent:hover {
-  background: color-mix(in srgb, var(--accent) 8%, transparent);
-}
-
 .btn-sm {
   padding: 0.5rem 1rem;
 }
@@ -863,10 +854,6 @@ main {
   background: var(--accent-2);
 }
 
-.hire-card .btn {
-  width: 100%;
-}
-
 /* ---------- Home: about ---------- */
 
 .about-grid {
@@ -1089,10 +1076,6 @@ main {
 }
 
 time,
-.nowrap {
-  white-space: nowrap;
-}
-
 .mono-tags {
   font-family: var(--mono);
   font-size: 0.75rem;
@@ -1442,18 +1425,6 @@ time,
   font-family: var(--mono);
   font-size: 0.9375rem;
   word-break: break-word;
-}
-
-.link-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.link-list a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
 }
 
 .copy-status {

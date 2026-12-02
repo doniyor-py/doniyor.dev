@@ -14,5 +14,5 @@
 /notes                             /    301
 /notes/                            /    301
 
-# CV source is for editing only; never serve it (it contains a plain mailto)
-/docs/cv-source.html               /404.html              404!
+# CV removed
+/docs/*                            /    301
