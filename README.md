@@ -7,7 +7,9 @@ The site is plain static HTML and CSS with a small amount of progressive-enhance
 ## Structure
 
 ```
-index.html              Home: intro, about, selected work, certifications, tech stack, contact form
+index.html              Home: intro, links and the contact form
+about/                  About me, hire card and tech stack
+certifications/         Certificates with verification links
 work/index.html         All projects
 work/<project>/         One case study per project
 contact/thanks/         Thank-you page the contact form (Formspree) returns to

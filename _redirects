@@ -8,7 +8,6 @@
 
 # Pages folded into the home page (Netlify matches with or without trailing slash)
 /contact/                          /#contact    301
-/about/                            /    301
 /experience/                       /    301
 /notes/                            /    301
 

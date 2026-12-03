@@ -1,5 +1,12 @@
 // Progressive enhancement only — every page works without this file.
 (function () {
+  // Sections that moved off the home page: send old /#anchors to their new pages.
+  var moved = { "#about-me": "/about/", "#certifications": "/certifications/", "#work": "/work/" };
+  if (location.pathname === "/" && moved[location.hash]) {
+    location.replace(moved[location.hash]);
+    return;
+  }
+
   var doc = document.documentElement;
   var header = document.querySelector(".site-header");
   var mq = function (q) { return window.matchMedia(q).matches; };
