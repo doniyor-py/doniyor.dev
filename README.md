@@ -12,6 +12,7 @@ work/index.html         All projects
 work/<project>/         One case study per project
 contact/                Contact form (Formspree) and a thank-you page
 404.html                Not-found page
+docs/                   CV (PDF), linked from the hero and footer
 assets/css/site.css     The only stylesheet (dark and light themes)
 assets/js/site.js       Theme toggle, scroll effects, email copy button
 assets/fonts/           Self-hosted Geist variable font + licence (OFL)

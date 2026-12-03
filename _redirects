@@ -11,5 +11,5 @@
 /experience/                       /    301
 /notes/                            /    301
 
-# CV removed
+# Anything under /docs/ except the CV file itself (existing files are served, not redirected)
 /docs/*                            /    301
