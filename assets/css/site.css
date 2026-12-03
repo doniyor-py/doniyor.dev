@@ -629,8 +629,24 @@ main,
   border: 1px solid var(--border);
 }
 
-.hero-social {
-  margin-top: 1.5rem;
+/* Three proof lines under the intro, then socials + certifications on one row. */
+.proof-list {
+  max-width: 36rem;
+  margin: -0.75rem 0 2rem;
+  font-size: 0.9375rem;
+}
+
+.proof-list a {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2rem;
+  margin-top: 1.75rem;
 }
 
 .pill {
@@ -723,13 +739,6 @@ main,
   margin-bottom: 2rem;
 }
 
-.stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem 2rem;
-  margin: 2.5rem 0 0;
-}
-
 .stat {
   display: flex;
   flex-direction: column-reverse;
@@ -737,7 +746,7 @@ main,
 
 .stat-num {
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: var(--tight);
@@ -911,8 +920,7 @@ main,
 }
 
 @media (min-width: 48rem) {
-  .grid-3,
-  .grid-4 {
+  .grid-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -920,9 +928,6 @@ main,
 @media (min-width: 64rem) {
   .grid-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  .grid-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
