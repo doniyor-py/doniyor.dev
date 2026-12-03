@@ -7,10 +7,10 @@ The site is plain static HTML and CSS with a small amount of progressive-enhance
 ## Structure
 
 ```
-index.html              Home: intro, about, selected work, tech stack
+index.html              Home: intro, about, selected work, certifications, tech stack, contact form
 work/index.html         All projects
 work/<project>/         One case study per project
-contact/                Contact form (Formspree) and a thank-you page
+contact/thanks/         Thank-you page the contact form (Formspree) returns to
 404.html                Not-found page
 docs/                   CV (PDF), linked from the hero and footer
 assets/css/site.css     The only stylesheet (dark and light themes)

@@ -61,7 +61,7 @@
     doc.addEventListener("mouseleave", function () { glow.classList.remove("is-on"); });
   }
 
-  // /contact/: turn the spelled-out email into a mailto link and copy button,
+  // Contact section: turn the spelled-out email into a mailto link and copy button,
   // so the address never appears as a plain mailto in the HTML source.
   var holder = document.querySelector("[data-email-user]");
   if (!holder) return;
