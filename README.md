@@ -1,6 +1,6 @@
 # doniyor.dev
 
-Personal portfolio site of Doniyor Mekhmonov, a software engineer in London. It covers who I am, the projects I've built (with short case studies) and how to get in touch.
+Personal portfolio site of Doniyorbek Mekhmonov, a software engineer in London. It covers who I am, the projects I've built (with short case studies) and how to get in touch.
 
 The site is plain static HTML and CSS with a small amount of progressive-enhancement JavaScript. There is no framework, no build step and no package manager.
 
