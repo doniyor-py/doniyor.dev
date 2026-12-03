@@ -68,6 +68,17 @@
     doc.addEventListener("mouseleave", function () { glow.classList.remove("is-on"); });
   }
 
+  // FinOps case study: play the agent feed once it scrolls into view.
+  var feeds = document.querySelectorAll("[data-feed]");
+  if (feeds.length && "IntersectionObserver" in window && !mq("(prefers-reduced-motion: reduce)")) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("is-live"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.4 });
+    for (var i = 0; i < feeds.length; i++) { feeds[i].classList.add("is-armed"); io.observe(feeds[i]); }
+  }
+
   // Contact section: turn the spelled-out email into a mailto link and copy button,
   // so the address never appears as a plain mailto in the HTML source.
   var holder = document.querySelector("[data-email-user]");

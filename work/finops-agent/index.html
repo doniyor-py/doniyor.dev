@@ -52,11 +52,24 @@
         <a class="back-link" href="/work/">&larr; All work</a>
         <p class="eyebrow">Case study</p>
         <h1>FinOps Agent</h1>
-        <p class="dateline">Built at Cursor Hack London · <time datetime="2026-04-30">30 Apr 2026</time></p>
+        <p class="dateline">Built at Cursor Hack London · <time datetime="2026-04-30">30 Apr 2026</time> · top 10 of 100+ teams</p>
         <ul class="chips"><li>FastAPI</li><li>Claude API</li><li>JWT</li><li>bcrypt</li><li>WebSockets</li><li>SQLAlchemy 2</li><li>SQLite</li><li>APScheduler</li><li>React</li><li>Vite</li></ul>
         <div class="mt-lg">
           <p><strong>FinOps Agent</strong> (repo name: Finoks) treats receivables as a guarded workflow rather than a single prompt. It chases late invoices, screens counterparties for AML risk and applies UK Late Payment Act statutory interest.</p>
+          <p><strong>Result: top 10 out of 100+ teams.</strong> We were a team of two, and I owned the backend from idea to demo, pivoting through three concepts before the deadline.</p>
           <p>Overdue invoices progress through deterministic rules, counterparty enrichment and a <strong>three-tier autonomy gate</strong> (<code>AUTO</code> / <code>ESCALATE</code> / <code>HARD_BLOCK</code>), so risky actions never go out without escalation.</p>
+          <figure class="figure">
+            <div class="feed" data-feed>
+              <p class="feed-head"><span class="pulse-dot" aria-hidden="true"></span>Agent activity</p>
+              <ol class="feed-list">
+                <li><span class="feed-inv">INV-1042</span><span class="feed-detail">£1,200 · 14 days overdue</span><span class="badge badge-accent">AUTO</span><span class="feed-note">Chaser email drafted by Claude and sent</span></li>
+                <li><span class="feed-inv">INV-1057</span><span class="feed-detail">£18,400 · 61 days overdue + statutory interest</span><span class="badge badge-wip">ESCALATE</span><span class="feed-note">Held for a person to approve</span></li>
+                <li><span class="feed-inv">INV-1063</span><span class="feed-detail">£9,750 · new counterparty</span><span class="badge badge-block">HARD_BLOCK</span><span class="feed-note">AML screen flagged it; no contact sent</span></li>
+                <li><span class="feed-inv">INV-1071</span><span class="feed-detail">£640 · 7 days overdue</span><span class="badge badge-accent">AUTO</span><span class="feed-note">Friendly reminder queued</span></li>
+              </ol>
+            </div>
+            <figcaption>How the autonomy gate routes overdue invoices (illustrative data).</figcaption>
+          </figure>
           <h2>How it works</h2>
           <ul>
             <li>FastAPI backend with JWT auth and bcrypt-hashed passwords; scheduled runs via APScheduler.</li>

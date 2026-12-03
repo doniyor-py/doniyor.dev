@@ -58,6 +58,7 @@
         <ul class="chips"><li>Claude API</li><li>Supabase</li><li>Strava OAuth2</li><li>TypeScript</li><li>Node.js</li><li>Telegram Bot API</li><li>Docker</li><li>Render</li></ul>
         <div class="mt-lg">
           <p>A Telegram-first assistant that pulls normalised workout data from Strava and Garmin into <strong>Supabase</strong> and routes free-text questions to <strong>Claude</strong> with recent activity as context, so answers are grounded in your training rather than generic advice.</p>
+          <p>I tested it end to end with my own Strava and Garmin accounts: real activities sync in through OAuth2, and the bot answers questions about my own training.</p>
           <h2>How it works</h2>
           <ul>
             <li><code>/connect strava</code> starts an OAuth2 flow; <code>/today</code> syncs the latest activities.</li>
@@ -65,6 +66,11 @@
             <li>Oura and TrainingPeaks adapters are scaffolded with OAuth and token persistence.</li>
             <li>Garmin has no public OAuth for individuals, so it uses an unofficial library with credentials encrypted at rest.</li>
             <li>Dockerised; on deploy, the service registers its Telegram webhook on start-up.</li>
+          </ul>
+          <h2>What I fixed in production</h2>
+          <ul>
+            <li>A failing Docker deployment on Render, traced to its root cause and fixed.</li>
+            <li>OAuth2 scope errors that blocked access to Strava activity data, traced and fixed.</li>
           </ul>
           <figure class="figure figure-narrow">
             <picture>
