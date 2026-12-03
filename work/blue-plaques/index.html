@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>London Blue Plaques Explorer · Doniyorbek Mekhmonov</title>
+    <meta name="description" content="London Blue Plaques Explorer: a full-stack app over 3,375 real plaques, with a 47-endpoint Flask and MongoDB API, geo search, aggregation analytics and an Angular front end." />
+    <link rel="canonical" href="https://doniyor.dev/work/blue-plaques/" />
+    <meta name="theme-color" content="#151312" />
+    <meta name="color-scheme" content="dark" />
+    <script>(function(d){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";d.dataset.theme=t;d.classList.add("js");document.querySelector('meta[name="color-scheme"]').content=t;document.querySelector('meta[name="theme-color"]').content=t==="light"?"#f5f5f0":"#151312"})(document.documentElement)</script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Doniyorbek Mekhmonov" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:title" content="London Blue Plaques Explorer · Doniyorbek Mekhmonov" />
+    <meta property="og:description" content="London Blue Plaques Explorer: a full-stack app over 3,375 real plaques, with a 47-endpoint Flask and MongoDB API, geo search, aggregation analytics and an Angular front end." />
+    <meta property="og:url" content="https://doniyor.dev/work/blue-plaques/" />
+    <meta property="article:published_time" content="2026-10-13" />
+    <meta property="og:image" content="https://doniyor.dev/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Doniyor Mekhmonov, Software Engineer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="London Blue Plaques Explorer · Doniyorbek Mekhmonov" />
+    <meta name="twitter:description" content="London Blue Plaques Explorer: a full-stack app over 3,375 real plaques, with a 47-endpoint Flask and MongoDB API, geo search, aggregation analytics and an Angular front end." />
+    <meta name="twitter:image" content="https://doniyor.dev/assets/og.png" />
+    <meta name="twitter:image:alt" content="Doniyor Mekhmonov, Software Engineer" />
+    <link rel="preload" href="/assets/fonts/geist-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="progress" aria-hidden="true"></div>
+      <div class="wrap nav-bar">
+        <a class="brand" href="/">doniyor.dev</a>
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/work/" aria-current="page">Work</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme"><svg class="icon i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2M12 20.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M1.5 12h2M20.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="icon i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      </div>
+    </header>
+    <main id="main">
+      <article class="wrap page-head prose">
+        <a class="back-link" href="/work/">&larr; All work</a>
+        <p class="eyebrow">Case study</p>
+        <h1>London Blue Plaques Explorer</h1>
+        <p class="dateline">Started <time datetime="2026-10-13">13 Oct 2026</time> · in progress</p>
+        <p class="muted">Full-stack web app · real Open Plaques London data</p>
+        <ul class="chips"><li>Python</li><li>Flask</li><li>MongoDB</li><li>JWT &amp; bcrypt</li><li>Cloudflare Turnstile</li><li>Angular 22</li><li>TypeScript</li><li>Leaflet</li></ul>
+        <div class="mt-lg">
+          <p>A full-stack app for exploring London&rsquo;s commemorative plaques: find the ones near you, walk to them and keep a record of the ones you&rsquo;ve visited. A Flask + MongoDB REST API serves <strong>3,375 real plaques</strong>, with an Angular front end on top.</p>
+          <figure class="figure">
+            <img src="/assets/img/work/blue-plaques-home-720.jpg" srcset="/assets/img/work/blue-plaques-home-720.jpg 720w, /assets/img/work/blue-plaques-home-1024.jpg 1024w" sizes="(max-width: 46rem) 100vw, 44rem" alt="Blue Plaques Explorer home page with the headline &lsquo;Every London street has a story fixed to its wall&rsquo;, a Charles Dickens plaque and buttons to find plaques nearby" width="720" height="500" loading="lazy" decoding="async" />
+            <figcaption>The Angular front end.</figcaption>
+          </figure>
+          <h2>The API</h2>
+          <ul>
+            <li><strong>47 endpoints</strong> across seven Flask Blueprints (plaques, visits, photos, auth, users, analytics, reports), documented in an endpoint reference and a Postman collection.</li>
+            <li>Real data: the raw Open Plaques export is converted into nested documents (people, roles, life events), with each plaque&rsquo;s borough resolved from its postcode.</li>
+            <li>Search by free text, borough, colour, category, year erected, or &ldquo;someone on the plaque was alive in year X&rdquo;.</li>
+            <li><strong>Nearby plaques</strong> with distance and walking time, using a 2dsphere index and <code>$geoNear</code>.</li>
+            <li>Analytics built with MongoDB <strong>aggregation pipelines</strong>: plaques per borough and decade, top-rated plaques, professions and personal progress. List results compute rating, review count and photo thumbnail inside the pipeline, so visit and photo arrays never leave the database.</li>
+          </ul>
+          <h2>Security and accounts</h2>
+          <ul>
+            <li>Sign-up protected by <strong>Cloudflare Turnstile</strong> and an emailed 6-digit code; login with JWT or Google; password reset and an admin role.</li>
+            <li>bcrypt password hashing, rate limiting and validation on every input; the app refuses to start with a missing or weak secret key.</li>
+            <li>Uploaded photos are re-encoded so location data (EXIF/GPS) is stripped before storage.</li>
+          </ul>
+          <h2>The front end</h2>
+          <p>Angular 22 with standalone components, lazy-loaded routes and reactive forms. A Leaflet map shows the nearest plaques with walking directions, filters live in the URL so searches can be shared, and the app is keyboard-friendly with labelled forms, screen-reader announcements and accessible dialogs.</p>
+          <figure class="figure">
+            <img src="/assets/img/work/blue-plaques-map-720.jpg" srcset="/assets/img/work/blue-plaques-map-720.jpg 720w, /assets/img/work/blue-plaques-map-1024.jpg 1024w" sizes="(max-width: 46rem) 100vw, 44rem" alt="Map of central London with colour-coded plaque markers beside a list of the nearest plaques and their walking distances" width="720" height="500" loading="lazy" decoding="async" />
+            <figcaption>Map view: the nearest plaques with walking distance.</figcaption>
+          </figure>
+        </div>
+        <div class="btn-row mt-lg">
+          <a class="btn btn-primary" href="https://github.com/doniyor-py/blue-plaques-api">View API repository on GitHub</a>
+          <a class="btn" href="/work/">Back to all work</a>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-cta">
+          <div>
+            <p class="footer-cta-q">Hiring a software engineer?</p>
+            <p class="footer-cta-sub">Open to new roles.</p>
+          </div>
+          <a class="btn btn-primary" href="/#contact"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Get in touch</a>
+        </div>
+        <div class="footer-row">
+          <nav aria-label="Footer"><ul class="footer-links"><li><a href="/#contact">Contact</a></li><li><a href="/certifications/">Certifications</a></li><li><a href="/docs/Doniyor_Mekhmonov_CV.pdf" download="Doniyorbek_Mekhmonov_CV.pdf">CV (PDF)</a></li></ul></nav>
+          <ul class="social"><li><a href="https://github.com/doniyor-py" rel="me noopener" aria-label="GitHub profile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a></li><li><a href="https://www.linkedin.com/in/doniyor-mekhmonov-a50b64329" rel="me noopener" aria-label="LinkedIn profile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li></ul>
+        </div>
+        <p class="copyright">&copy; 2026 Doniyorbek Mekhmonov · London</p>
+      </div>
+    </footer>
+    <script src="/assets/js/site.js" defer></script>
+  </body>
+</html>
