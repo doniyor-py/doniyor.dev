@@ -1169,6 +1169,12 @@ time,
   background: color-mix(in srgb, var(--accent) 5%, var(--surface));
 }
 
+/* Linked chips (certifications) look like plain chips; the li handles hover. */
+.chips a {
+  color: inherit;
+  text-decoration: none;
+}
+
 .chip-label {
   font-size: 0.75rem;
   font-weight: 600;
