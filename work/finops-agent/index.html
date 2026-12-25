@@ -55,7 +55,7 @@
         <p class="dateline">Built at Cursor Hack London · <time datetime="2026-04-30">30 Apr 2026</time> · top 10 of 100+ teams</p>
         <ul class="chips"><li>FastAPI</li><li>Claude API</li><li>JWT</li><li>bcrypt</li><li>WebSockets</li><li>SQLAlchemy 2</li><li>SQLite</li><li>APScheduler</li><li>React</li><li>Vite</li></ul>
         <div class="mt-lg">
-          <p><strong>FinOps Agent</strong> (repo name: Finoks) treats receivables as a guarded workflow rather than a single prompt. It chases late invoices, screens counterparties for AML risk and applies UK Late Payment Act statutory interest.</p>
+          <p><strong>FinOps Agent</strong> treats receivables as a guarded workflow rather than a single prompt. It chases late invoices, screens counterparties for AML risk and applies UK Late Payment Act statutory interest.</p>
           <p><strong>Result: top 10 out of 100+ teams.</strong> We were a team of two, and I owned the backend from idea to demo, pivoting through three concepts before the deadline.</p>
           <p>Overdue invoices progress through deterministic rules, counterparty enrichment and a <strong>three-tier autonomy gate</strong> (<code>AUTO</code> / <code>ESCALATE</code> / <code>HARD_BLOCK</code>), so risky actions never go out without escalation.</p>
           <figure class="figure">
@@ -76,12 +76,13 @@
             <li>Claude drafts chaser emails, with template fallbacks when no API key is set.</li>
             <li>The agent&rsquo;s activity feed streams to a React UI over a WebSocket.</li>
             <li>Seeded demo invoices exercise every branch of the autonomy gate.</li>
+            <li>57 tests cover the autonomy gate, the rules engine, the AML checks and the API, and run on every push with GitHub Actions.</li>
           </ul>
           <h2>Compliance framing</h2>
           <p>The backend sets compliance context (POCA 2002, MLR 2017, FCA FCG, NCA typologies and the Late Payment of Commercial Debts (Interest) Act 1998) beside the mechanics, so every decision the agent makes can be traced to a rule.</p>
         </div>
         <div class="btn-row mt-lg">
-          <a class="btn btn-primary" href="https://github.com/doniyor-py/Finoks">View repository on GitHub</a>
+          <a class="btn btn-primary" href="https://github.com/doniyor-py/finops-agent">View repository on GitHub</a>
           <a class="btn" href="/work/">Back to all work</a>
         </div>
       </article>
