@@ -56,7 +56,7 @@
         <p class="muted">Full-stack web app · real Open Plaques London data</p>
         <ul class="chips"><li>Python</li><li>Flask</li><li>MongoDB</li><li>JWT &amp; bcrypt</li><li>Cloudflare Turnstile</li><li>Angular 22</li><li>TypeScript</li><li>Leaflet</li></ul>
         <div class="mt-lg">
-          <p>A full-stack app for exploring London&rsquo;s commemorative plaques: find the ones near you, walk to them and keep a record of the ones you&rsquo;ve visited. A Flask + MongoDB REST API serves <strong>3,375 real plaques</strong>, with an Angular front end on top.</p>
+          <p>A full-stack app for exploring London&rsquo;s commemorative plaques: find the ones near you, walk to them and record your visits. A Flask + MongoDB REST API serves <strong>3,375 real plaques</strong> to an Angular front end.</p>
           <figure class="figure">
             <img src="/assets/img/work/blue-plaques-home-720.jpg" srcset="/assets/img/work/blue-plaques-home-720.jpg 720w, /assets/img/work/blue-plaques-home-1024.jpg 1024w" sizes="(max-width: 46rem) 100vw, 44rem" alt="Blue Plaques Explorer home page with the headline &lsquo;Every London street has a story fixed to its wall&rsquo;, a Charles Dickens plaque and buttons to find plaques nearby" width="720" height="500" loading="lazy" decoding="async" />
             <figcaption>The Angular front end.</figcaption>
@@ -64,19 +64,19 @@
           <h2>The API</h2>
           <ul>
             <li><strong>47 endpoints</strong> across seven Flask Blueprints (plaques, visits, photos, auth, users, analytics, reports), documented in an endpoint reference and a Postman collection.</li>
-            <li>Real data: the raw Open Plaques export is converted into nested documents (people, roles, life events), with each plaque&rsquo;s borough resolved from its postcode.</li>
+            <li>Real data: a script turns the raw Open Plaques export into nested documents (people, roles, life events) and finds each plaque&rsquo;s borough from its postcode.</li>
             <li>Search by free text, borough, colour, category, year erected, or &ldquo;someone on the plaque was alive in year X&rdquo;.</li>
             <li><strong>Nearby plaques</strong> with distance and walking time, using a 2dsphere index and <code>$geoNear</code>.</li>
-            <li>Analytics built with MongoDB <strong>aggregation pipelines</strong>: plaques per borough and decade, top-rated plaques, professions and personal progress. List results compute rating, review count and photo thumbnail inside the pipeline, so visit and photo arrays never leave the database.</li>
+            <li>Analytics built with MongoDB <strong>aggregation pipelines</strong>: plaques per borough and decade, top-rated plaques, professions and personal progress. Lists get their rating, review count and photo thumbnail inside the pipeline, so visit and photo arrays never leave the database.</li>
           </ul>
           <h2>Security and accounts</h2>
           <ul>
-            <li>Sign-up protected by <strong>Cloudflare Turnstile</strong> and an emailed 6-digit code; login with JWT or Google; password reset and an admin role.</li>
-            <li>bcrypt password hashing, rate limiting and validation on every input; the app refuses to start with a missing or weak secret key.</li>
-            <li>Uploaded photos are re-encoded so location data (EXIF/GPS) is stripped before storage.</li>
+            <li>Sign-up is protected by <strong>Cloudflare Turnstile</strong> and an emailed 6-digit code. Login uses JWT or Google, with password reset and an admin role.</li>
+            <li>bcrypt password hashing, rate limiting and validation on every input. The app refuses to start with a missing or weak secret key.</li>
+            <li>Uploaded photos are re-encoded, which strips location data (EXIF/GPS) before storage.</li>
           </ul>
           <h2>The front end</h2>
-          <p>Angular 22 with standalone components, lazy-loaded routes and reactive forms. A Leaflet map shows the nearest plaques with walking directions, filters live in the URL so searches can be shared, and the app is keyboard-friendly with labelled forms, screen-reader announcements and accessible dialogs.</p>
+          <p>Angular 22 with standalone components, lazy-loaded routes and reactive forms. A Leaflet map shows the nearest plaques with walking directions. Filters live in the URL, so searches can be shared. The app is keyboard-friendly, with labelled forms, screen-reader announcements and accessible dialogs.</p>
           <figure class="figure">
             <img src="/assets/img/work/blue-plaques-map-720.jpg" srcset="/assets/img/work/blue-plaques-map-720.jpg 720w, /assets/img/work/blue-plaques-map-1024.jpg 1024w" sizes="(max-width: 46rem) 100vw, 44rem" alt="Map of central London with colour-coded plaque markers beside a list of the nearest plaques and their walking distances" width="720" height="500" loading="lazy" decoding="async" />
             <figcaption>Map view: the nearest plaques with walking distance.</figcaption>
