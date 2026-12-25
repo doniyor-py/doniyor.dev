@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Work · Doniyorbek Mekhmonov</title>
-    <meta name="description" content="Projects by Doniyorbek Mekhmonov: Blue Plaques Explorer, FinOps Agent, FitFlow and the HighSuit card game, built with Flask, MongoDB, FastAPI, the Claude API and Java." />
+    <meta name="description" content="Projects by Doniyorbek Mekhmonov: Blue Plaques Explorer, BetaMatch, FinOps Agent, FitFlow and the HighSuit card game, built with Flask, MongoDB, FastAPI, the Claude API and Java." />
     <link rel="canonical" href="https://doniyor.dev/work/" />
     <meta name="theme-color" content="#151312" />
     <meta name="color-scheme" content="dark" />
@@ -15,7 +15,7 @@
     <meta property="og:site_name" content="Doniyorbek Mekhmonov" />
     <meta property="og:locale" content="en_GB" />
     <meta property="og:title" content="Work · Doniyorbek Mekhmonov" />
-    <meta property="og:description" content="Projects by Doniyorbek Mekhmonov: Blue Plaques Explorer, FinOps Agent, FitFlow and the HighSuit card game, built with Flask, MongoDB, FastAPI, the Claude API and Java." />
+    <meta property="og:description" content="Projects by Doniyorbek Mekhmonov: Blue Plaques Explorer, BetaMatch, FinOps Agent, FitFlow and the HighSuit card game, built with Flask, MongoDB, FastAPI, the Claude API and Java." />
     <meta property="og:url" content="https://doniyor.dev/work/" />
     <meta property="og:image" content="https://doniyor.dev/assets/og.png" />
     <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
     <meta property="og:image:alt" content="Doniyor Mekhmonov, Software Engineer" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Work · Doniyorbek Mekhmonov" />
-    <meta name="twitter:description" content="Projects by Doniyorbek Mekhmonov: Blue Plaques Explorer, FinOps Agent, FitFlow and the HighSuit card game, built with Flask, MongoDB, FastAPI, the Claude API and Java." />
+    <meta name="twitter:description" content="Projects by Doniyorbek Mekhmonov: Blue Plaques Explorer, BetaMatch, FinOps Agent, FitFlow and the HighSuit card game, built with Flask, MongoDB, FastAPI, the Claude API and Java." />
     <meta name="twitter:image" content="https://doniyor.dev/assets/og.png" />
     <meta name="twitter:image:alt" content="Doniyor Mekhmonov, Software Engineer" />
     <link rel="preload" href="/assets/fonts/geist-latin-var.woff2" as="font" type="font/woff2" crossorigin />
@@ -50,19 +50,27 @@
       <section class="wrap page-head" aria-labelledby="work-title">
         <p class="eyebrow">Work</p>
         <h1 id="work-title">Projects</h1>
-        <p class="lede">Backends and agents I&rsquo;ve built, strongest first.</p>
+        <p class="lede">Backends, real-time apps and AI agents I&rsquo;ve built, strongest first.</p>
       </section>
 
-      <section class="wrap" aria-labelledby="backend-title">
-        <h2 class="group-title" id="backend-title">Backend &amp; AI</h2>
-        <div class="grid grid-3">
+      <section class="wrap" aria-labelledby="main-projects-title">
+        <h2 class="group-title" id="main-projects-title">Main projects</h2>
+        <div class="grid grid-2">
           <article class="pcard" id="london-blue-plaques">
             <div class="pcard-top"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span></div>
             <h3><a href="/work/blue-plaques/">Blue Plaques Explorer</a></h3>
             <p class="pcard-meta">Started <time datetime="2026-10-13">13 Oct 2026</time> · full stack</p>
             <p class="pcard-desc">Find and visit London&rsquo;s 3,375 commemorative plaques: search and filters, a clustered map, in-app walking directions, check-ins, reviews and photos, with admin moderation tools.</p>
             <p class="mono-tags">Angular · Flask · MongoDB · Leaflet</p>
-            <div class="project-links"><a class="btn btn-sm btn-primary" href="https://plaques.doniyor.dev" target="_blank" rel="noopener">Live site<span class="visually-hidden">: Blue Plaques Explorer (opens in a new tab)</span></a><!-- GitHub links go here --></div>
+            <div class="project-links"><a class="btn btn-sm btn-primary" href="/work/blue-plaques/">Case study<span class="visually-hidden">: Blue Plaques Explorer</span></a><a class="btn btn-sm" href="https://plaques.doniyor.dev" target="_blank" rel="noopener">Live site<span class="visually-hidden">: Blue Plaques Explorer (opens in a new tab)</span></a><!-- GitHub links go here --></div>
+          </article>
+          <article class="pcard" id="betamatch">
+            <div class="pcard-top"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9.8 8a2.3 2.3 0 0 1 4.4.7c0 1.5-2.2 1.8-2.2 2.8"/><path d="M12 14h.01"/></svg></span><span class="badge badge-accent">Live</span></div>
+            <h3><a href="/work/betamatch/">BetaMatch</a></h3>
+            <p class="pcard-meta">Started <time datetime="2026-12-03">3 Dec 2026</time> · full stack</p>
+            <p class="pcard-desc">A real-time guessing game for two players with 843 famous people. The server decides every move, and dropped connections pick up where they left off.</p>
+            <p class="mono-tags">FastAPI · WebSockets · React · TypeScript · Docker</p>
+            <div class="project-links"><a class="btn btn-sm btn-primary" href="/work/betamatch/">Case study<span class="visually-hidden">: BetaMatch</span></a><a class="btn btn-sm" href="https://betamatch.onrender.com" target="_blank" rel="noopener">Live site<span class="visually-hidden">: BetaMatch (opens in a new tab)</span></a><a class="btn btn-sm" href="https://github.com/doniyor-py/BetaMatch">GitHub<span class="visually-hidden">: BetaMatch</span></a></div>
           </article>
           <article class="pcard" id="finops-agent">
             <div class="pcard-top"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="badge badge-accent">Top 10 of 100+</span></div>
@@ -70,7 +78,7 @@
             <p class="pcard-meta">Built at Cursor Hack London · <time datetime="2026-04-30">30 Apr 2026</time></p>
             <p class="pcard-desc">Autonomous accounts-receivable agent with a three-tier autonomy gate. Built at a hackathon in a team of two; I owned the backend.</p>
             <p class="mono-tags">FastAPI · Claude API · JWT · bcrypt · WebSockets · SQLite · React</p>
-            <div class="project-links"><a class="btn btn-sm btn-primary" href="/work/finops-agent/">Case study<span class="visually-hidden">: FinOps Agent</span></a><a class="btn btn-sm" href="https://github.com/doniyor-py/Finoks">GitHub<span class="visually-hidden">: FinOps Agent</span></a></div>
+            <div class="project-links"><a class="btn btn-sm btn-primary" href="/work/finops-agent/">Case study<span class="visually-hidden">: FinOps Agent</span></a><a class="btn btn-sm" href="https://github.com/doniyor-py/finops-agent">GitHub<span class="visually-hidden">: FinOps Agent</span></a></div>
           </article>
           <article class="pcard" id="fitflow">
             <div class="pcard-top"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><span class="badge badge-accent">Deployed</span></div>
@@ -78,7 +86,7 @@
             <p class="pcard-meta">Published <time datetime="2026-04-14">14 Apr 2026</time> · updated <time datetime="2026-05-06">6 May 2026</time> · deployed on Render</p>
             <p class="pcard-desc">AI fitness-coaching bot on Telegram that syncs your Strava and Garmin activities into Supabase and answers training questions with Claude, using your recent workouts as context.</p>
             <p class="mono-tags">TypeScript · Claude API · Supabase · OAuth2 · Docker · Render</p>
-            <div class="project-links"><a class="btn btn-sm btn-primary" href="/work/fitflow/">Case study<span class="visually-hidden">: FitFlow</span></a><a class="btn btn-sm" href="https://github.com/doniyor-py/fitness-telegrambot">GitHub<span class="visually-hidden">: FitFlow</span></a></div>
+            <div class="project-links"><a class="btn btn-sm btn-primary" href="/work/fitflow/">Case study<span class="visually-hidden">: FitFlow</span></a><a class="btn btn-sm" href="https://github.com/doniyor-py/fitflow">GitHub<span class="visually-hidden">: FitFlow</span></a></div>
           </article>
         </div>
       </section>
